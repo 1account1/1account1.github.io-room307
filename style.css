@@ -1,0 +1,60 @@
+@font-face {
+    font-family: dgm;
+    src: url(DungGeunMo.woff);
+}
+body{
+    background-color: #ac2929;
+    margin: 0;
+}
+#lyric{
+    font-family: "Times New Roman", Times, Georgia, serif;
+    font-size: xx-large;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    height: fit-content;
+    white-space: nowrap;
+    z-index: 10;
+}
+#bglyric{
+    font-size: xx-large;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    height: fit-content;
+    background-color: white;
+    border-top: solid;
+    border-width: 3px;
+    white-space: nowrap;
+    color: white;
+    border-color: black;
+}
+#discordlogo{
+    text-align: center;
+    margin-top: 10px;
+}
+#keyy{
+    text-align: center;
+    margin-top: 10vh;
+}
+.boxx{
+    font-size: xx-large;
+    border: solid;
+    margin: 0;
+}
+td{
+    margin: 0;
+    padding: 0;
+}
+tr{
+    border-collapse: collapse;
+}
+table{
+    font-family: dgm;
+    width: fit-content;
+    margin: 0 auto;
+    border-collapse: collapse;
+    margin-bottom: 10%;
+}
